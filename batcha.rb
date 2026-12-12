@@ -5,22 +5,22 @@
 class Batcha < Formula
   desc "Declarative deployment tool for AWS Batch Job Definitions"
   homepage "https://github.com/kyosu-1/batcha"
-  version "0.3.0"
+  version "0.3.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kyosu-1/batcha/releases/download/v0.3.0/batcha_0.3.0_darwin_amd64.tar.gz"
-      sha256 "cf928d6de4f2225c70dc305573864c8cca5880d4bde2eaa03404e9fc27fe26f4"
+      url "https://github.com/kyosu-1/batcha/releases/download/v0.3.1/batcha_0.3.1_darwin_amd64.tar.gz"
+      sha256 "e4fcdf23dffcb9added7ffd86b14f1be896c078a30fa3d39babdf4fa6bb5b992"
 
-      def install
+      define_method(:install) do
         bin.install "batcha"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kyosu-1/batcha/releases/download/v0.3.0/batcha_0.3.0_darwin_arm64.tar.gz"
-      sha256 "6bd3a058bcce13459ae8e838fe249c3a2afa420ddb464f67eabbe2be0fe450af"
+      url "https://github.com/kyosu-1/batcha/releases/download/v0.3.1/batcha_0.3.1_darwin_arm64.tar.gz"
+      sha256 "ba4a4acd60c1227516f66e3f8b42efa2b941bcac1907b2d6c296ec49fbd1ee76"
 
-      def install
+      define_method(:install) do
         bin.install "batcha"
       end
     end
@@ -28,16 +28,16 @@ class Batcha < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kyosu-1/batcha/releases/download/v0.3.0/batcha_0.3.0_linux_amd64.tar.gz"
-      sha256 "069ef827132841355225920e6f22cf499db0b3d5e67d62812b92e5f1461b1bfd"
-      def install
+      url "https://github.com/kyosu-1/batcha/releases/download/v0.3.1/batcha_0.3.1_linux_amd64.tar.gz"
+      sha256 "ad6a93b25a72345687efee01c8e3cf6f3155d6a1d9fedf25c3ca25b58b258267"
+      define_method(:install) do
         bin.install "batcha"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kyosu-1/batcha/releases/download/v0.3.0/batcha_0.3.0_linux_arm64.tar.gz"
-      sha256 "afe022305428fa81bca2c9742467f08916ce30c901f04f7bd2b4f6fa030682e5"
-      def install
+      url "https://github.com/kyosu-1/batcha/releases/download/v0.3.1/batcha_0.3.1_linux_arm64.tar.gz"
+      sha256 "60cb5a197ec3e87c1a10bf67e29f568f9155f9bbd9d13e5acef0a9fda1ff25f0"
+      define_method(:install) do
         bin.install "batcha"
       end
     end
